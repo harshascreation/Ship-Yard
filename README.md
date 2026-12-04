@@ -3,8 +3,8 @@
 A responsive product catalog built with Next.js and TypeScript.
 
 - Live site: https://harshascreation.github.io/Ship-Yard/
-- Lighthouse mobile Performance: 96/100 on the catalog and 100/100 on a
-  product page, measured against the production static export
+- Lighthouse mobile Performance: 99/100 on the catalog and 99/100 on a
+  product page, measured on the live site
 - [Lighthouse report screenshot](./docs/lighthouse-mobile.png)
 
 ## Run locally
