@@ -121,6 +121,44 @@ a {
   color: #175cd3;
 }
 
+.status {
+  align-items: start;
+  background: #fff;
+  border: 1px solid #e8ebf1;
+  border-radius: 16px;
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  margin: 48px auto;
+  max-width: 560px;
+  padding: 32px;
+}
+
+.status h1 {
+  font-size: 1.75rem;
+}
+
+.status p {
+  color: #667085;
+}
+
+.button {
+  background: #175cd3;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 600;
+  justify-content: center;
+  padding: 12px 18px;
+}
+
+.button:hover {
+  background: #1849a9;
+}
+
 .detail {
   align-items: center;
   background: #fff;

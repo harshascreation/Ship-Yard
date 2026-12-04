@@ -6,11 +6,13 @@ export default function Error({
   reset: () => void;
 }) {
   return (
-    <div className="status">
-      <p>Something went wrong loading this page.</p>
-      <button onClick={() => reset()}>
-        Try again
-      </button>
-    </div>
+    <main className="container">
+      <div className="status" role="alert">
+        <p>Something went wrong loading this page.</p>
+        <button className="button" onClick={() => reset()}>
+          Try again
+        </button>
+      </div>
+    </main>
   );
 }
