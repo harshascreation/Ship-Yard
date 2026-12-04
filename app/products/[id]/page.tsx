@@ -3,7 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import DeferredReviews from "../../components/DeferredReviews";
-import { getProduct, products } from "../../data/products";
+import {
+  getProduct,
+  getProductImagePath,
+  products,
+} from "../../data/products";
 
 export async function generateMetadata({
   params,
@@ -53,12 +57,13 @@ export default async function ProductPage({
       <article className="detail">
         <div className="detail-art" style={{ background: product.accent }}>
           <Image
-            src={product.image}
+            src={getProductImagePath(product.image)}
             alt={product.name}
             width={760}
             height={570}
             className="detail-img"
             sizes="(max-width: 760px) 100vw, 50vw"
+            priority
           />
         </div>
 

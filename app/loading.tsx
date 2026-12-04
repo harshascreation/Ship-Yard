@@ -1,7 +1,9 @@
 export default function Loading() {
   return (
-    <div className="status">
+    <main className="container">
+      <div className="status" role="status">
       <p>Loading ShipYard...</p>
-    </div>
+      </div>
+    </main>
   );
 }

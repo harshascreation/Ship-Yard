@@ -126,3 +126,7 @@ export const products: Product[] = [
 export function getProduct(id: string): Product | undefined {
   return products.find((product) => product.id === id);
 }
+
+export function getProductImagePath(image: string): string {
+  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${image}`;
+}
