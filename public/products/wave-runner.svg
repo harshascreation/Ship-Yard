@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="25" y1="18" x2="430" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCEBFF"/>
+      <stop offset="1" stop-color="#A9C8F6"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="130" y1="110" x2="336" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D7E2F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="345" rx="28" fill="url(#bg)"/>
+  <circle cx="358" cy="82" r="44" fill="#FFFFFF" fill-opacity=".35"/>
+  <path d="M75 265c43-7 73-36 98-78l21-37c7-13 22-18 36-12l40 18c18 8 33 19 45 34l43 54c13 16 1 39-19 39H90c-22 0-35-15-15-18Z" fill="url(#shoe)" stroke="#56739D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m178 192 50 12m-61 8 58 13m-72 7 61 14m47-82 31 16-29 22-25-11" stroke="#7195C7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M91 281h292" stroke="#56739D" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,7 +1,30 @@
-
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import DeferredReviews from "../../components/DeferredReviews";
 import { getProduct, products } from "../../data/products";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product Not Found | ShipYard",
+      description: "The requested product could not be found.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.tagline,
+  };
+}
 
 export function generateStaticParams() {
   return products.map((product) => ({
@@ -28,13 +51,15 @@ export default async function ProductPage({
       </Link>
 
       <article className="detail">
-        <div
-          className="detail-art"
-          style={{ background: product.accent }}
-        >
-          <span className="detail-emoji">
-            {product.emoji}
-          </span>
+        <div className="detail-art" style={{ background: product.accent }}>
+          <Image
+            src={product.image}
+            alt={product.name}
+            width={760}
+            height={570}
+            className="detail-img"
+            sizes="(max-width: 760px) 100vw, 50vw"
+          />
         </div>
 
         <div className="detail-body">
@@ -50,9 +75,9 @@ export default async function ProductPage({
             ${product.price}
           </span>
 
-        <p className="detail-desc">
+          <p className="detail-desc">
             {product.description}
-        </p>
+          </p>
           <h2 className="detail-specs-title">Specs</h2>
 
           <ul className="detail-specs">
@@ -62,6 +87,7 @@ export default async function ProductPage({
           </ul>
         </div>
       </article>
+      <DeferredReviews />
     </main>
   );
 }

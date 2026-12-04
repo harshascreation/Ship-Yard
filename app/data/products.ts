@@ -4,79 +4,122 @@ export interface Product {
   name: string;
   tagline: string;
   price: number;
-  category: "Sneakers" | "Audio" | "Wearables" | "Gadgets";
+  category: string;
   emoji: string;
   accent: string;
   description: string;
   specs: string[];
+  image: string;
 }
 
 export const products: Product[] = [
   {
     id: "wave-runner",
     name: "Wave Runner",
-    tagline: "Running sneakers for everyday adventures.",
+    tagline: "Move freely. Go further.",
     price: 129,
-    category: "Sneakers",
+    category: "Footwear",
     emoji: "👟",
-    accent: "#6c8cff",
-    description: "Lightweight sneakers with a comfortable foam sole.",
-    specs: ["Knit upper", "Foam sole", "Lightweight design"],
+    accent: "#dbeafe",
+    description:
+      "Wave Runner is designed for everyday movement, combining comfort and a clean design for your daily adventures.",
+    specs: [
+      "Lightweight construction",
+      "Breathable upper",
+      "Comfortable cushioning",
+      "Flexible sole",
+    ],
+    image: "/products/wave-runner.svg",
   },
   {
     id: "pulse-buds",
     name: "Pulse Buds",
-    tagline: "Wireless earbuds with clear sound.",
-    price: 89,
+    tagline: "Your sound. Your world.",
+    price: 79,
     category: "Audio",
     emoji: "🎧",
-    accent: "#a06cff",
-    description: "Compact wireless earbuds for music and calls.",
-    specs: ["Wireless audio", "USB-C case", "8-hour battery"],
+    accent: "#fce7f3",
+    description:
+      "Pulse Buds deliver clear sound in a compact design, making them suitable for music, calls, and everyday listening.",
+    specs: [
+      "Wireless connectivity",
+      "Compact charging case",
+      "Touch controls",
+      "Comfortable fit",
+    ],
+    image: "/products/pulse-buds.svg",
   },
   {
     id: "nova-watch",
     name: "Nova Watch",
-    tagline: "A smart watch for your daily routine.",
-    price: 159,
+    tagline: "A smarter way to stay connected.",
+    price: 199,
     category: "Wearables",
     emoji: "⌚",
-    accent: "#45b8a8",
-    description: "A smart watch with activity tracking and notifications.",
-    specs: ["Activity tracking", "Heart-rate sensor", "Water resistant"],
+    accent: "#ede9fe",
+    description:
+      "Nova Watch brings useful everyday features to your wrist with a modern design and an easy-to-read display.",
+    specs: [
+      "Digital display",
+      "Activity tracking",
+      "Customizable watch faces",
+      "Water-resistant design",
+    ],
+    image: "/products/nova-watch.svg",
   },
   {
     id: "orbit-speaker",
     name: "Orbit Speaker",
-    tagline: "Portable sound wherever you go.",
+    tagline: "Big sound. Small space.",
     price: 99,
     category: "Audio",
     emoji: "🔊",
-    accent: "#f0a34a",
-    description: "A portable speaker with rich sound and wireless connectivity.",
-    specs: ["Bluetooth", "Portable design", "Rechargeable battery"],
+    accent: "#ffedd5",
+    description:
+      "Orbit Speaker brings your favorite audio to life with a portable design that fits easily into your space.",
+    specs: [
+      "Portable design",
+      "Wireless connectivity",
+      "Rechargeable battery",
+      "Clear audio output",
+    ],
+    image: "/products/orbit-speaker.svg",
   },
   {
     id: "pixel-lamp",
     name: "Pixel Lamp",
-    tagline: "A creative light for your workspace.",
-    price: 49,
+    tagline: "Light up your ideas.",
+    price: 59,
     category: "Gadgets",
     emoji: "💡",
-    accent: "#e879a8",
-    description: "A colorful desk lamp designed for modern workspaces.",
-    specs: ["Adjustable brightness", "Color modes", "USB powered"],
+    accent: "#fef9c3",
+    description:
+      "Pixel Lamp adds a modern touch to your desk with adjustable lighting for studying, working, or relaxing.",
+    specs: [
+      "Adjustable brightness",
+      "Modern desk design",
+      "Energy-efficient lighting",
+      "Simple controls",
+    ],
+    image: "/products/pixel-lamp.svg",
   },
   {
     id: "cloud-pack",
     name: "Cloud Pack",
-    tagline: "A lightweight backpack for everyday carry.",
-    price: 79,
-    category: "Gadgets",
+    tagline: "Carry your day with ease.",
+    price: 89,
+    category: "Accessories",
     emoji: "🎒",
-    accent: "#7c9db8",
-    description: "A practical backpack with space for your daily essentials.",
-    specs: ["Laptop compartment", "Multiple pockets", "Lightweight fabric"],
+    accent: "#dcfce7",
+    description:
+      "Cloud Pack is a practical everyday backpack designed to keep your essentials organized while you're on the move.",
+    specs: [
+      "Multiple storage compartments",
+      "Padded shoulder straps",
+      "Lightweight material",
+      "Everyday carry design",
+    ],
+    image: "/products/cloud-pack.svg",
   },
 ];
 
